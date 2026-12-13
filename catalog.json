@@ -1535,36 +1535,6 @@
       "available": true
     },
     {
-      "id": "4603051817",
-      "name": "Small Frozen Pond Ceramic Tray – Handmade Blue Jewelry Catchall",
-      "price": 53.0,
-      "currency": "USD",
-      "image": "assets/etsy/4603051817-23612c311f1cb834.jpg",
-      "imageAlt": "Small Frozen Pond Ceramic Tray – Handmade Blue Jewelry Catchall",
-      "description": "I made this oval tray from a slab of B-Mix clay using a slab mold, then finished it with my Frozen Pond glaze combination.\n\nMy favorite detail is the way the glaze wraps around the outside rim. From underneath, it almost looks like icing on a glazed donut! The simple shape lets the glaze stand out, whether you use the tray for jewelry, keys, or just leave it out on display.\n\nThe photos show the actual piece you'll receive. Because each piece is handmade, small quirks and imperfections are part of its character, including slight variations in shape or a foot that isn't perfectly flat. If you have a concern about the quality of your piece, please reach out. I'm happy to work with you to arrange a return.\n\nCare & Details\n- Handmade from B-Mix clay using a slab mold\n- Frozen Pond glaze\n- Unglazed underside with my JP maker's mark\n\nDimensions: 9 5/8 x 3 x 1/2",
-      "seoDescription": "I made this oval tray from a slab of B-Mix clay using a slab mold, then finished it with my Frozen Pond glaze combination.\n\nMy favorite detail is the way the glaze wraps around the outside rim. From underneath, it almost looks like icing on a glazed donut! The simple shape lets the glaze stand out, whether you use the tray for jewelry, keys, or just leave it out on display.\n\nThe photos show the actual piece you'll receive. Because each piece is handmade, small quirks and imperfections are part of its character, including slight variations in shape or a foot that isn't perfectly flat. If you have a concern about the quality of your piece, please reach out. I'm happy to work with you to arrange a return.\n\nCare & Details\n- Handmade from B-Mix clay using a slab mold\n- Frozen Pond glaze\n- Unglazed underside with my JP maker's mark\n\nDimensions: 9 5/8 x 3 x 1/2",
-      "tags": [
-        "ceramic tray",
-        "blue ceramic tray",
-        "pottery tray",
-        "ceramic catchall",
-        "jewelry tray",
-        "handmade pottery",
-        "small ceramic tray",
-        "blue pottery",
-        "decorative tray",
-        "one of a kind",
-        "frozen pond glaze",
-        "blue ceramic decor",
-        "ceramic trinket tray"
-      ],
-      "etsyUrl": "https://www.etsy.com/listing/4603051817",
-      "sectionId": "61198261",
-      "listedAt": 1793054719,
-      "state": "active",
-      "available": true
-    },
-    {
       "id": "4603074558",
       "name": "Floral Tray – Handmade Ceramic Jewelry Tray – Sgraffito Flowers",
       "price": 50.0,
@@ -1786,6 +1756,36 @@
       "etsyUrl": "https://www.etsy.com/listing/4605304124",
       "sectionId": "61198261",
       "listedAt": 1793323085,
+      "state": "sold_out",
+      "available": false
+    },
+    {
+      "id": "4603051817",
+      "name": "Small Frozen Pond Ceramic Tray – Handmade Blue Jewelry Catchall",
+      "price": 53.0,
+      "currency": "USD",
+      "image": "assets/etsy/4603051817-23612c311f1cb834.jpg",
+      "imageAlt": "Small Frozen Pond Ceramic Tray – Handmade Blue Jewelry Catchall",
+      "description": "I made this oval tray from a slab of B-Mix clay using a slab mold, then finished it with my Frozen Pond glaze combination.\n\nMy favorite detail is the way the glaze wraps around the outside rim. From underneath, it almost looks like icing on a glazed donut! The simple shape lets the glaze stand out, whether you use the tray for jewelry, keys, or just leave it out on display.\n\nThe photos show the actual piece you'll receive. Because each piece is handmade, small quirks and imperfections are part of its character, including slight variations in shape or a foot that isn't perfectly flat. If you have a concern about the quality of your piece, please reach out. I'm happy to work with you to arrange a return.\n\nCare & Details\n- Handmade from B-Mix clay using a slab mold\n- Frozen Pond glaze\n- Unglazed underside with my JP maker's mark\n\nDimensions: 9 5/8 x 3 x 1/2",
+      "seoDescription": "I made this oval tray from a slab of B-Mix clay using a slab mold, then finished it with my Frozen Pond glaze combination.\n\nMy favorite detail is the way the glaze wraps around the outside rim. From underneath, it almost looks like icing on a glazed donut! The simple shape lets the glaze stand out, whether you use the tray for jewelry, keys, or just leave it out on display.\n\nThe photos show the actual piece you'll receive. Because each piece is handmade, small quirks and imperfections are part of its character, including slight variations in shape or a foot that isn't perfectly flat. If you have a concern about the quality of your piece, please reach out. I'm happy to work with you to arrange a return.\n\nCare & Details\n- Handmade from B-Mix clay using a slab mold\n- Frozen Pond glaze\n- Unglazed underside with my JP maker's mark\n\nDimensions: 9 5/8 x 3 x 1/2",
+      "tags": [
+        "ceramic tray",
+        "blue ceramic tray",
+        "pottery tray",
+        "ceramic catchall",
+        "jewelry tray",
+        "handmade pottery",
+        "small ceramic tray",
+        "blue pottery",
+        "decorative tray",
+        "one of a kind",
+        "frozen pond glaze",
+        "blue ceramic decor",
+        "ceramic trinket tray"
+      ],
+      "etsyUrl": "https://www.etsy.com/listing/4603051817",
+      "sectionId": "61198261",
+      "listedAt": 1793054719,
       "state": "sold_out",
       "available": false
     }
